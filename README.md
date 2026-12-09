@@ -38,12 +38,12 @@ Build an interactive **annual sales report for 2022** that lets the business:
 | **Gender** | **Women ≈ 64%** of sales vs men ≈ 36% |
 | **Order status** | ~92% delivered; cancelled + returned + refunded ≈ 8% |
 | **Top states** | Maharashtra, Karnataka, Uttar Pradesh ≈ 36% of sales |
-| **Age group** | "Adult" (31–49) ≈ 50% of orders; Adult women are the largest segment |
+| **Age group** | "Adult" (31-49) ≈ 50% of orders; Adult women are the largest segment |
 | **Channels** | Amazon (~35% of orders), Myntra, Flipkart ≈ 80% combined |
 | **Trend** | Sales decline gradually from September to November |
 
 ### ✅ Recommendation
-> **Target women aged 30–49 in Maharashtra, Karnataka and Uttar Pradesh with ads, offers and coupons on Amazon, Myntra and Flipkart.**
+> **Target women aged 30-49 in Maharashtra, Karnataka and Uttar Pradesh with ads, offers and coupons on Amazon, Myntra and Flipkart.**
 
 Also: run promotions for the Sept–Nov slowdown and investigate the ~8% cancellations/returns.
 
