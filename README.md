@@ -73,7 +73,7 @@ Vrinda-Store-Sales_Dashboard/
 2. Open it in **desktop Microsoft Excel** (slicers don't work in Excel web/mobile).
 3. Go to the **Vrinda Store Report Dashboard** sheet and use the Month / Channel / Category slicers.
 
-📚 Data Source
+## 📚 Data Source
 
 Dataset and problem statement: Vrinda Store sample project by Rishabh Mishra (YouTube). Dashboard build, analysis and insights documented by me in Excel.
 
