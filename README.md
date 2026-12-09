@@ -80,8 +80,6 @@ Dataset and problem statement: Vrinda Store sample project by Rishabh Mishra (Yo
 ## 👤 Author
 **Mohammad Shadab Alam** – MSc AI & ML, Jamia Millia Islamia
 🔗 https://www.linkedin.com/in/mohammad-shadab-alam-816378263/ · 💻https://github.com/mdshadab5033
-Guided learning project based on the tutorial "Full Project in Excel with Interactive Dashboard" by Rishabh Mishra (YouTube). Dataset and problem statement are from the tutorial; the analysis was reproduced and documented by me.
 
-👤 Author
 
-Mohammad Shadab Alam – MSc AI & ML, Jamia Millia Islamia LinkedIn · GitHub
+
