@@ -1,5 +1,5 @@
 # Vrinda-Store-Sales_Dashboard
-# 🛍️ Vrinda Store – Annual Sales Report 2022 | Excel Interactive Dashboard
+# 🛍️ Vrinda Store - Annual Sales Report 2022 | Excel Interactive Dashboard
 
 ![Dashboard Preview](Dashboard.png)
 
@@ -50,12 +50,12 @@ Also: run promotions for the Sept–Nov slowdown and investigate the ~8% cancell
 ---
 
 ## 🔧 Project Workflow
-1. **Data Cleaning** – standardized `Gender` (`M`/`Man` → Men, `W`/`Women` → Women), cleaned sizes, removed null/invalid rows → **31,047 rows × 21 columns**
+1. **Data Cleaning** - standardized `Gender` (`M`/`Man` → Men, `W`/`Women` → Women), cleaned sizes, removed null/invalid rows → **31,047 rows × 21 columns**
 2. **Feature Engineering**
    - Age Group: `=IF(E2>=50,"Senior",IF(E2<=30,"Teenager","Adult"))`
    - Month: `=TEXT(G2,"mmm")`
-3. **Analysis** – 6 pivot tables answering the business questions
-4. **Dashboard** – pivot charts, hidden gridlines, consistent theme, slicers linked via *Report Connections*
+3. **Analysis** - 6 pivot tables answering the business questions
+4. **Dashboard** - pivot charts, hidden gridlines, consistent theme, slicers linked via *Report Connections*
 
 ## 🛠️ Tools & Skills
 Microsoft Excel · Pivot Tables & Charts · Slicers · Data Cleaning · Formulas (`IF`, `TEXT`) · Dashboard Design · Business Insight Writing
@@ -78,7 +78,7 @@ Vrinda-Store-Sales_Dashboard/
 Dataset and problem statement: Vrinda Store sample project by Rishabh Mishra (YouTube). Dashboard build, analysis and insights documented by me in Excel.
 
 ## 👤 Author
-**Mohammad Shadab Alam** – MSc AI & ML, Jamia Millia Islamia
+**Mohammad Shadab Alam** - MSc AI & ML, Jamia Millia Islamia
 🔗 https://www.linkedin.com/in/mohammad-shadab-alam-816378263/ · 💻https://github.com/mdshadab5033
 
 
